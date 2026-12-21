@@ -91,6 +91,7 @@ If it isn't logged, it didn't happen. Standards and primitives for tamper-eviden
 - [SLSA](https://slsa.dev/) — Supply-chain Levels for Software Artifacts: standards and tooling for build integrity.
 - [Sigstore](https://www.sigstore.dev/) — Keyless signing, certificate transparency, and timestamping for software artifacts.
 - [The Update Framework (TUF)](https://theupdateframework.io/) — Specification for securing software update systems against repository compromise.
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) — Open-source verifier and conformance corpus for validating the integrity of exported AI runtime evidence archives.
 - [OpenTelemetry](https://opentelemetry.io/) — Vendor-neutral observability (traces, metrics, logs): the backbone of agent audit trails.
 
 ### 🌱 From my 500-repo build
