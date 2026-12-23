@@ -34,7 +34,7 @@ The laws, standards, and voluntary frameworks that define what "responsible AI" 
 
 ### 🌱 From my 500-repo build
 
-- [eu-ai-act-mapper](https://github.com/ramtoo-cell/eu-ai-act-mapper) — Maps AI systems and use cases to EU AI Act risk tiers and obligations.
+- [ai-governance-eu-ai-act-mapper](https://github.com/ramtoo-cell/ai-governance-eu-ai-act-mapper) — Maps AI systems and use cases to EU AI Act risk tiers and obligations.
 
 ## 🛡️ Policy Engines & Guardrails
 
@@ -48,9 +48,7 @@ Enforce allow/deny rules on what models and agents can do — at the prompt, too
 
 ### 🌱 From my 500-repo build
 
-- [agent-guardian](https://github.com/ramtoo-cell/agent-guardian) — AI agent governance sidecar: policy engine, budget guardrails, and a hash-chained audit log with red-team evals.
-- [policy-engine](https://github.com/ramtoo-cell/policy-engine) — Declarative policy engine for constraining agent behavior at runtime.
-- [agentgate](https://github.com/ramtoo-cell/agentgate) — Policy gateway for AI agents: allow/deny decisions at the tool-call boundary.
+- [ai-governance-policy-engine](https://github.com/ramtoo-cell/ai-governance-policy-engine) — Declarative policy engine for constraining agent behavior at runtime.
 
 ## 🧪 Eval Harnesses
 
@@ -80,7 +78,7 @@ Think like the attacker. Frameworks and scanners for adversarial testing of AI s
 
 ### 🌱 From my 500-repo build
 
-- [jailbreak-fuzzer](https://github.com/ramtoo-cell/jailbreak-fuzzer) — Fuzzer for probing LLM jailbreak and prompt-injection weaknesses.
+- [ai-safety-jailbreak-fuzzer](https://github.com/ramtoo-cell/ai-safety-jailbreak-fuzzer) — Fuzzer for probing LLM jailbreak and prompt-injection weaknesses.
 
 ## 🔗 Audit Trails & Provenance
 
@@ -95,7 +93,7 @@ If it isn't logged, it didn't happen. Standards and primitives for tamper-eviden
 
 ### 🌱 From my 500-repo build
 
-- [audit-trail](https://github.com/ramtoo-cell/audit-trail) — Tamper-evident, hash-chained audit trail for agent actions.
+- [ai-governance-audit-trail](https://github.com/ramtoo-cell/ai-governance-audit-trail) — Tamper-evident, hash-chained audit trail for agent actions.
 
 ## 🧰 Agent Sandboxing & Kill Switches
 
@@ -109,8 +107,8 @@ Contain the blast radius. Isolation runtimes and emergency controls for agents t
 
 ### 🌱 From my 500-repo build
 
-- [kill-switch](https://github.com/ramtoo-cell/kill-switch) — Emergency kill switch and containment controls for runaway agents.
-- [mcp-server](https://github.com/ramtoo-cell/mcp-server) — Sandboxed MCP server template for tool-calling agents.
+- [ai-governance-kill-switch](https://github.com/ramtoo-cell/ai-governance-kill-switch) — Emergency kill switch and containment controls for runaway agents.
+- [agent-mcp-server](https://github.com/ramtoo-cell/agent-mcp-server) — Sandboxed MCP server template for tool-calling agents.
 
 ## 📚 Papers & Books
 
@@ -135,7 +133,6 @@ Production-grade open-source tooling for observing, tracing, and governing AI sy
 
 ### 🌱 From my 500-repo build
 
-- [agent-guardian](https://github.com/ramtoo-cell/agent-guardian) — AI agent governance sidecar: policy engine, budget guardrails, and a hash-chained audit log with red-team evals.
 
 ## 🤝 Contributing
 
