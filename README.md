@@ -54,6 +54,7 @@ Enforce allow/deny rules on what models and agents can do — at the prompt, too
 
 Measure before you claim. Standard harnesses for benchmarking models and agents on safety, capability, and alignment.
 
+- [agentest](https://github.com/srpadmanabhuni/agentest) — Pytest plugin that checks recorded AI agent traces and tool calls offline.
 - [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) — The standard open framework for evaluating language models on 60+ benchmarks.
 - [HELM](https://crfm.stanford.edu/helm/) — Stanford's Holistic Evaluation of Language Models: broad, multi-metric transparency.
 - [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) — The UK AI Safety Institute's framework for LLM and agentic safety evaluations.
